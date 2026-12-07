@@ -131,20 +131,6 @@ Classifies wines into three cultivars from 13 chemical features.
 
 Applies a classical computer-vision pipeline to five images: resize (256×256), BGR→HSV conversion, colour thresholding with `cv2.inRange`, morphological opening (erode then dilate), Sobel edge detection, and Haar cascade face detection.
 
-<p align="center">
-  <img src="assets/Image.jpg" alt="Input images" width="800">
-</p>
-
-<p align="center">
-  <img src="assets/summary_grid.png" alt="Original, HSV, colour mask, morphology and Sobel edges for each image" width="700">
-</p>
-
-Face detection uses `haarcascade_frontalface_default.xml` with `scaleFactor=1.1` and `minNeighbors=5`. Only the astronaut portrait contains a detectable face; the other four images correctly return zero detections.
-
-<p align="center">
-  <img src="assets/face_detection_row.png" alt="Face detection results" width="800">
-</p>
-
 ### 3. CNN: MNIST Digit Classification
 
 Compares a convolutional network against a dense baseline on a 20,000-image MNIST training subset.
