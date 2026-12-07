@@ -127,10 +127,6 @@ Classifies wines into three cultivars from 13 chemical features.
 | 1 | 0.93 | 1.00 | 0.97 | 14 |
 | 2 | 1.00 | 0.90 | 0.95 | 10 |
 
-<p align="center">
-  <img src="assets/Photo.jpg" alt="Wine class distribution" width="380">
-</p>
-
 ### 2. OpenCV: Preprocessing & Face Detection
 
 Applies a classical computer-vision pipeline to five images: resize (256×256), BGR→HSV conversion, colour thresholding with `cv2.inRange`, morphological opening (erode then dilate), Sobel edge detection, and Haar cascade face detection.
