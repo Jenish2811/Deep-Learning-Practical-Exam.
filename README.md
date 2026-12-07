@@ -98,7 +98,7 @@ pip install -r requirements.txt
 ## 📸 Preview
 ![Image](Image.png)
 ![Preview](Preview.png)
-![Photo](Photo.pngs)
+![Photo](Photo.png)
 
 ### Run the notebook
 
