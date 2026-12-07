@@ -1,0 +1,6 @@
+Step / Topic,Task type,Dataset used,Key metric,Result achieved,Time taken (min)
+ANN,Multi-class Classification,"Wine Recognition (178 rows, 13 features)",Accuracy,97.22%,30
+OpenCV,Preprocessing & Detection,5 images (4 scikit-image + 1 own),N/A (faces detected),3 faces (minNeighbors=5),40
+CNN,Classification,"MNIST subset (20,000 train / 4,000 test)",Accuracy,98.10%,40
+RNN,Time-series Regression,"Melbourne daily min temp (3,650 days)",RMSE,2.35 °C,40
+Transformer,Inference,"5 India paragraphs, 10 questions, 3 prompts",Accuracy (manually checked),8/10 correct,45
